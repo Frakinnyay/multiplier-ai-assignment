@@ -1,0 +1,14 @@
+order_id,customer_id,product,amount,order_date,status
+101,1,Laptop,1200,2024-01-10,completed
+102,2,Smartphone,800,10/02/2024,done
+103,3,Headphones,150,03-15-2024,completed
+104,4,Office Chair,,2024-03-20,pending
+105,5,Desk,350,21/03/2024,canceled
+106,6,Notebook,5,2024-04-01,completed
+107,7,Pen,,04-10-2024,completed
+108,8,Monitor,300,2024-05-05,completed
+109,9,Keyboard,100,06/06/2024,refunded
+110,10,Mouse,50,2024-07-01,completed
+111,,Laptop,1200,2024-07-10,completed
+112,2,Smartphone,,07/15/2024,done
+113,3,Unknown Product,200,2024-08-01,completed

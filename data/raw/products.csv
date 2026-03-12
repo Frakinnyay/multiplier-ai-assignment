@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+1,Laptop,Electronics,1200
+2,Smartphone,Electronics,800
+3,Headphones,Electronics,150
+4,Office Chair,Furniture,200
+5,Desk,Furniture,350
+6,Notebook,Stationery,5
+7,Pen,Stationery,2
+8,Monitor,Electronics,300
+9,Keyboard,Electronics,100
+10,Mouse,Electronics,50

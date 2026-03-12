@@ -1,0 +1,11 @@
+customer_id,name,email,region,signup_date,is_valid_email
+2,Jane Smith,jane.smith@email.com,South,2023-02-15,True
+3,Michael Brown,michael@email,West,2023-03-20,True
+4,Sarah Johnson,,East,2023-03-25,False
+5,David Lee,david.lee@email.com,Unknown,2023-04-01,True
+6,Emily Clark,emily@email.com,North,2023-05-12,True
+1,John Doe,john.doe@email.com,North,2023-06-01,True
+8,Olivia White,olivia@email.com,South,2023-07-15,True
+9,Daniel Hall,daniel@email.com,East,2023-08-20,True
+10,Ava Scott,ava@email.com,West,2023-09-10,True
+7,Chris Martin,chris@email.com,West,,True

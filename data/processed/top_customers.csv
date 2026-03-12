@@ -1,0 +1,8 @@
+customer_id,name,region,total_spend
+2.0,Jane Smith,South,1600.0
+1.0,John Doe,North,1200.0
+3.0,Michael Brown,West,350.0
+8.0,Olivia White,South,300.0
+10.0,Ava Scott,West,50.0
+6.0,Emily Clark,North,5.0
+7.0,Chris Martin,West,0.0

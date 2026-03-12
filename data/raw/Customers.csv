@@ -1,0 +1,12 @@
+customer_id,name,email,region,signup_date
+1,John Doe,JOHN@example.com,North,2023-01-10
+2,Jane Smith,Jane.smith@email.com,South,2023-02-15
+3,Michael Brown,michael@email,West,2023-03-20
+4,Sarah Johnson,,East,2023-03-25
+5,David Lee,david.lee@email.com,,2023-04-01
+6,Emily Clark,EMILY@email.com,North,2023-05-12
+7,Chris Martin,chris@email.com,West,invalid_date
+1,John Doe,john.doe@email.com,North,2023-06-01
+8,Olivia White,olivia@email.com,South,2023-07-15
+9,Daniel Hall,daniel@email.com,East,2023-08-20
+10,Ava Scott,ava@email.com,West,2023-09-10
